@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap");
+
+.stMainBlockContainer { max-width: 1104px; padding: 80px 32px 64px; }
+.stMain h1 { color: #0A6B4C; font-size: 40px; padding: 0 0 12px; }
+
+/* The answer looks like a medicine box: English on one face, Urdu on the other */
+.pack { display: flex; background: #fff; border-radius: 6px; overflow: hidden; perspective: 1400px; }
+.face { flex: 1; min-width: 0; animation: show 200ms ease-out; }
+.face.urdu {
+  flex: 0 0 36%; direction: rtl; border-left: 2px dashed #C3CFCA;
+  font-family: "Noto Nastaliq Urdu", serif; line-height: 2.2;
+  transform-origin: left; animation: unfold 420ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.band { background: #0A6B4C; color: #fff; padding: 0 32px; height: 116px; display: flex; align-items: center; }
+.pack.not-ours .band { background: #4B5F57; }
+.band h2 { color: inherit; padding: 0; margin: 0; overflow-wrap: anywhere; }
+.english .band h2 { font-family: "Barlow Condensed", sans-serif; font-size: clamp(38px, 6vw, 68px); font-weight: 700; line-height: 1; letter-spacing: -0.01em; }
+.urdu .band h2 { font-family: inherit; font-size: 32px; line-height: 2.4; }
+.print { padding: 28px 32px; display: grid; gap: 24px; }
+.urdu .print { gap: 14px; }
+.contains { font-size: 20px; font-weight: 600; margin: 0; text-wrap: pretty; }
+.urdu .contains { font-size: 16px; font-weight: 400; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px 32px; }
+.print h3 { font-family: inherit; font-size: 15px; font-weight: 600; color: #4B5F57; margin: 0; padding: 0; }
+.print ul { list-style: none; margin: 0; padding: 0; }
+.print li { margin: 0; padding: 2px 0; font-size: 17px; }
+.urdu .print li { font-size: 16px; padding: 0; }
+.careful { background: #FFF1D0; border-radius: 4px; padding: 16px; }
+.careful h3, .careful li { color: #6B4300; }
+.strip { margin: 16px 0 0; color: #4B5F57; }
+.strip strong { color: #15251F; }
+.strip a { color: #0A6B4C; }
+
+/* The choices look like the small end of a box */
+[class*="st-key-choice"] { background: #fff; border-top: 12px solid #C3CFCA; border-radius: 6px; padding: 14px 18px 18px; }
+[class*="st-key-choice-ours"] { border-top-color: #0A6B4C; }
+[class*="st-key-choice"] button { min-height: 48px; }
+[class*="st-key-choice"] button p { font-family: "Barlow Condensed", sans-serif; font-size: 26px; font-weight: 700; }
+[class*="st-key-choice"] { animation: rise 260ms cubic-bezier(0.23, 1, 0.32, 1) backwards; }
+.stColumn:nth-child(2) [class*="st-key-choice"] { animation-delay: 50ms; }
+.stColumn:nth-child(3) [class*="st-key-choice"] { animation-delay: 100ms; }
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p { color: #4B5F57; opacity: 1; }
+.stButton button { transition: transform 150ms cubic-bezier(0.34, 1.56, 0.64, 1); }
+.stButton button:active { transform: scale(0.96); }
+.stTextInput input { font-size: 24px; font-weight: 500; }
+
+@keyframes show { from { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+@keyframes unfold { from { transform: rotateY(-75deg); opacity: 0.3; } }
+
+@media (max-width: 720px) {
+  .pack { flex-direction: column; }
+  .face.urdu { border-left: 0; animation: show 200ms ease-out; }
+  .band { height: auto; min-height: 84px; padding: 8px 20px; }
+  .print { padding: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .face, .face.urdu, [class*="st-key-choice"] { animation: none; }
+  .stButton button { transition: none; }
+  .stButton button:active { transform: none; }
+}
