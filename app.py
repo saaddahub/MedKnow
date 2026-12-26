@@ -2,6 +2,7 @@
 from html import escape
 from pathlib import Path
 
+import speech_recognition as sr
 import streamlit as st
 
 from medknow.answer import make_report
@@ -9,6 +10,7 @@ from medknow.brain import MedKnow
 from medknow.database import DB_FILE
 from medknow.group_model import MODEL_FILE as GROUP_FILE
 from medknow.photo_model import MODEL_FILE as PHOTO_FILE
+from medknow.voice import LANGUAGES, speech_to_text
 
 TITLES = {
     "en": {"uses": "Used for", "side_effects": "Side effects", "others": "Other brands with the same ingredients", "warnings": "Be careful"},
@@ -113,17 +115,43 @@ def show_answer(answer):
 # ---------- the two pages ----------
 
 def find_page():
-    way = st.segmented_control("How do you want to ask?", ["Type", "Photo of the box"], default="Type", required=True, label_visibility="collapsed")
+    way = st.segmented_control("How do you want to ask?", ["Type", "Photo of the box", "Voice"], default="Type", required=True, label_visibility="collapsed")
     if way == "Type":
         text = st.text_input("Which medicine?", placeholder="agmentin", max_chars=200, on_change=forget_choice)
         st.caption("Write a name, even if the spelling is wrong, or what it is for: bukhar ki dawai, بخار کی دوا")
         if text.strip():
             show_answer(medknow.ask(text))
-    else:
+    elif way == "Photo of the box":
         photo = st.file_uploader("Photo of the box, with the name facing you", type=["jpg", "jpeg", "png"])
         st.caption("We read the photo and do not keep it.")
         if photo:
             show_photo_answer(photo)
+
+
+    else:
+        language = st.radio("Which language will you speak?", LANGUAGES, horizontal=True)
+        recording = st.audio_input("Say the medicine name, or what it is for")
+        st.caption("Your recording is sent to Google to turn it into text. We do not keep it.")
+        if recording:
+            show_voice_answer(recording, language)
+
+
+def show_voice_answer(recording, language):
+    try:
+        with st.spinner("Listening to your recording."):
+            if st.session_state.get("voice_id") != (recording.file_id, language):   # send each recording only once
+                st.session_state.voice_text = speech_to_text(recording, language)
+                st.session_state.voice_id = (recording.file_id, language)
+                forget_choice()
+    except (sr.RequestError, OSError):
+        st.error("We could not reach the speech service. Check your internet, or type the name instead.")
+        return
+    text = st.session_state.voice_text
+    if text:
+        st.write(f"We heard **{text}**. If this is wrong, record it again or type the name.")
+        show_answer(medknow.ask(text))
+    else:
+        st.write("We could not understand the recording. Speak close to the microphone and try again.")
 
 
 def show_photo_answer(photo):

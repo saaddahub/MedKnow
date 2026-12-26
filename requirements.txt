@@ -6,4 +6,5 @@ notebook
 easyocr
 pillow
 streamlit
+SpeechRecognition
 pytest
