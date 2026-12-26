@@ -21,7 +21,9 @@ LONGEST = 1500   # WhatsApp messages from Twilio stop at 1,600 characters
 
 HELP = (
     "Send me a medicine name, a photo of the box, or a voice note in Urdu.\n"
-    "دوا کا نام، ڈبے کی تصویر، یا اردو میں وائس نوٹ بھیجیں۔"
+    "دوا کا نام، ڈبے کی تصویر، یا اردو میں وائس نوٹ بھیجیں۔\n\n"
+    "Voice notes are sent to Google to turn them into text. We do not keep them.\n"
+    "وائس نوٹ کو لکھائی میں بدلنے کے لیے گوگل کو بھیجا جاتا ہے۔ ہم اسے محفوظ نہیں کرتے۔"
 )
 EMERGENCY = (
     "This may be an emergency. Go to the nearest hospital now, or call Rescue 1122.\n"
