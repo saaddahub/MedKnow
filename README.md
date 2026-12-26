@@ -12,12 +12,12 @@ We train small, classic models with scikit-learn. There is no LLM.
 | 2. Logistic regression | Predicts the medicine group from a description | To do |
 | 3. Random Forest | Finds the medicine name in the text on a box photo | To do |
 
-**First result for Model 1**, on 1,000 misspelled names searched against 162,530 names. The table shows how often the right name was in the top 3:
+**First result for Model 1**, on 1,000 misspelled names searched against 162,455 names. The table shows how often the right name was in the top 3:
 
 | Method | 1 mistake | 2 mistakes |
 |---|---|---|
-| TF-IDF only | 73% | 39% |
-| TF-IDF + edit distance | 95% | 74% |
+| TF-IDF only | 74% | 38% |
+| TF-IDF + edit distance | 94% | 71% |
 
 ## Run it
 
