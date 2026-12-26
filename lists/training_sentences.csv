@@ -1,0 +1,257 @@
+group,sentence
+pain and fever,fever medicine
+pain and fever,medicine for headache
+pain and fever,body pain
+pain and fever,joint pain medicine
+pain and fever,back pain
+pain and fever,muscle pain and swelling
+pain and fever,toothache
+pain and fever,pain killer
+pain and fever,high temperature
+pain and fever,period pain tablet
+pain and fever,medicine to bring down fever
+pain and fever,knee pain
+pain and fever,neck pain and stiffness
+pain and fever,pain after an injury
+pain and fever,headache and fever
+pain and fever,arthritis pain
+infection,infection medicine
+infection,antibiotic
+infection,throat infection
+infection,sore throat
+infection,chest infection
+infection,urine infection
+infection,worms in stomach
+infection,malaria medicine
+infection,typhoid fever
+infection,wound infection
+infection,tooth infection
+infection,dysentery
+infection,tb medicine
+infection,viral infection
+infection,sinus infection
+infection,infected wound with pus
+stomach,acidity
+stomach,heartburn
+stomach,stomach pain
+stomach,gas and bloating
+stomach,constipation medicine
+stomach,diarrhoea medicine
+stomach,vomiting
+stomach,nausea medicine
+stomach,indigestion
+stomach,stomach ulcer
+stomach,burning in chest after food
+stomach,loose motion
+stomach,stomach cramps
+stomach,travel sickness
+stomach,medicine to stop vomiting
+stomach,cannot pass stool
+brain and nerves,epilepsy medicine
+brain and nerves,seizure
+brain and nerves,depression medicine
+brain and nerves,anxiety
+brain and nerves,cannot sleep
+brain and nerves,sleep medicine
+brain and nerves,migraine
+brain and nerves,nerve pain
+brain and nerves,dizziness
+brain and nerves,memory loss
+brain and nerves,parkinson disease
+brain and nerves,panic attacks
+brain and nerves,mental illness
+brain and nerves,feeling sad all the time
+brain and nerves,fits
+brain and nerves,tingling and numb hands
+breathing and allergy,cough medicine
+breathing and allergy,cough syrup
+breathing and allergy,asthma
+breathing and allergy,asthma inhaler
+breathing and allergy,breathing problem
+breathing and allergy,short of breath
+breathing and allergy,allergy medicine
+breathing and allergy,sneezing
+breathing and allergy,runny nose
+breathing and allergy,cold
+breathing and allergy,blocked nose
+breathing and allergy,phlegm in chest
+breathing and allergy,dry cough
+breathing and allergy,hay fever
+breathing and allergy,wheezing
+breathing and allergy,runny nose cold medicine
+heart and blood pressure,blood pressure medicine
+heart and blood pressure,high blood pressure
+heart and blood pressure,heart medicine
+heart and blood pressure,heart attack
+heart and blood pressure,chest pain heart
+heart and blood pressure,cholesterol medicine
+heart and blood pressure,high cholesterol
+heart and blood pressure,fast heartbeat
+heart and blood pressure,irregular heartbeat
+heart and blood pressure,heart failure
+heart and blood pressure,heart disease
+heart and blood pressure,stroke prevention
+heart and blood pressure,bp tablet
+heart and blood pressure,low blood pressure
+heart and blood pressure,swelling in legs from heart disease
+heart and blood pressure,angina
+diabetes,diabetes medicine
+diabetes,high blood sugar
+diabetes,blood sugar
+diabetes,insulin
+diabetes,sugar medicine
+diabetes,type 2 diabetes
+diabetes,blood diabetes high
+diabetes,diabetes tablet
+diabetes,lower blood sugar
+diabetes,sugar level is high
+diabetes,type 1 diabetes
+diabetes,insulin injection for sugar
+diabetes,control sugar
+diabetes,medicine for sugar patient
+diabetes,diabetes injection
+diabetes,diabetic
+eye and ear,eye drops
+eye and ear,red eye
+eye and ear,eye redness
+eye and ear,eye infection
+eye and ear,dry eyes
+eye and ear,itchy eyes
+eye and ear,glaucoma
+eye and ear,ear pain
+eye and ear,ear drops
+eye and ear,ear infection
+eye and ear,ear wax
+eye and ear,eye pain
+eye and ear,eye medicine
+eye and ear,watery eyes
+eye and ear,eye pressure
+eye and ear,eye burning
+skin,skin rash
+skin,itching cream
+skin,itching medicine
+skin,acne
+skin,acne cream
+skin,ringworm
+skin,eczema
+skin,skin infection
+skin,skin allergy cream
+skin,dry skin
+skin,dandruff
+skin,fungal infection of skin
+skin,dark spots on face
+skin,burn on skin
+skin,scabies
+skin,psoriasis
+hormones,thyroid medicine
+hormones,thyroid
+hormones,hormone medicine
+hormones,low hormone
+hormones,steroid
+hormones,underactive thyroid
+hormones,overactive thyroid
+hormones,hormone problem
+hormones,low testosterone
+hormones,growth hormone
+hormones,goitre
+hormones,adrenal problem
+hormones,hormone replacement
+hormones,thyroid tablet
+hormones,weight gain from thyroid
+hormones,hormone deficiency
+women's health,period problem
+women's health,irregular periods
+women's health,heavy periods
+women's health,period medicine
+women's health,period high blood
+women's health,pregnancy medicine
+women's health,birth control
+women's health,contraceptive pill
+women's health,menopause
+women's health,trouble getting pregnant
+women's health,pregnancy vomiting
+women's health,period delay
+women's health,vaginal infection
+women's health,pcos
+women's health,breast milk problem
+women's health,late period
+vitamins,vitamin tablet
+vitamins,vitamin deficiency
+vitamins,weakness
+vitamins,strength medicine for weakness
+vitamins,calcium for bones
+vitamins,bone strength
+vitamins,low calcium
+vitamins,multivitamin
+vitamins,vitamin d
+vitamins,vitamin b12
+vitamins,folic acid
+vitamins,tiredness and weakness
+vitamins,nutrition supplement
+vitamins,zinc
+vitamins,vitamin c
+vitamins,omega 3
+cancer,cancer medicine
+cancer,cancer treatment
+cancer,breast cancer
+cancer,blood cancer
+cancer,lung cancer
+cancer,chemotherapy
+cancer,tumour
+cancer,leukaemia
+cancer,prostate cancer
+cancer,cancer tablet
+cancer,cancer injection
+cancer,stomach cancer
+cancer,skin cancer
+cancer,lymphoma
+cancer,liver cancer
+cancer,bone cancer
+blood,anaemia
+blood,anaemia medicine
+blood,iron tablet
+blood,low haemoglobin
+blood,low blood count
+blood,blood clot
+blood,blood thinner
+blood,bleeding that does not stop
+blood,iron deficiency
+blood,low iron
+blood,low platelets
+blood,haemophilia
+blood,clot in leg
+blood,blood medicine for anaemia
+blood,iron syrup
+blood,less blood in body
+urine and kidney,urine burning
+urine and kidney,burning when passing urine
+urine and kidney,prostate medicine
+urine and kidney,enlarged prostate
+urine and kidney,kidney stone
+urine and kidney,frequent urine
+urine and kidney,cannot hold urine
+urine and kidney,urine problem
+urine and kidney,slow urine
+urine and kidney,kidney medicine
+urine and kidney,erection problem
+urine and kidney,bladder problem
+urine and kidney,bed wetting
+urine and kidney,urine stops and starts
+urine and kidney,kidney pain
+urine and kidney,blocked urine
+vaccines,vaccine
+vaccines,polio vaccine
+vaccines,hepatitis vaccine
+vaccines,flu vaccine
+vaccines,children vaccine
+vaccines,measles vaccine
+vaccines,tetanus injection
+vaccines,rabies vaccine
+vaccines,typhoid vaccine
+vaccines,vaccine for prevention
+vaccines,baby vaccination
+vaccines,pneumonia vaccine
+vaccines,covid vaccine
+vaccines,chickenpox vaccine
+vaccines,immunisation
+vaccines,travel vaccine

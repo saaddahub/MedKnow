@@ -1,4 +1,14 @@
 pandas
-scikit-learn
+scikit-learn>=1.10
 rapidfuzz
+joblib
 notebook
+easyocr
+pillow
+streamlit
+SpeechRecognition
+flask
+twilio
+requests
+soundfile
+pytest

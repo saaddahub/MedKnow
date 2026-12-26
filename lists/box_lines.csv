@@ -1,0 +1,1177 @@
+photo,text,height,position,label
+practice_0_0,Fuganol 2% Cream,0.1929,0.0932,name
+practice_0_0,Sertaconazole 2% w/w,0.0675,0.2395,ingredient
+practice_0_0,Net content 60 ml,0.0852,0.299,other
+practice_0_0,Shake well before use,0.0595,0.4212,other
+practice_0_0,Store below,0.09,0.5048,other
+practice_0_0,MRP_,0.0643,0.6222,other
+practice_0_0,Rs. 13429,0.0772,0.5981,other
+practice_0_0,Mfg: Date 03/2026,0.0788,0.7251,other
+practice_0_0,Pvt Ltd,0.0418,0.7653,company
+practice_0_0,Benedic Pharmaceutical,0.0691,0.7685,company
+practice_0_0,25 €,0.0954,0.4909,other
+practice_0_1,Sovert,0.1583,0.1083,name
+practice_0_1,Betahistine 24mg,0.1021,0.2938,ingredient
+practice_0_1,Rx only,0.0667,0.4458,other
+practice_0_1,Net content 60 ml,0.0833,0.5438,other
+practice_0_1,For oral use,0.0667,0.6792,other
+practice_0_1,Solvate Laboratries Pvt Ltd,0.0604,0.7792,company
+practice_0_2,Ketoconazole 2% wlv,0.0549,0.0814,ingredient
+practice_0_2,Batch No_B25953,0.0425,0.1841,other
+practice_0_2,Shake well before use,0.046,0.2584,other
+practice_0_2,Krent 2% Shampoo,0.1558,0.3327,name
+practice_0_2,To be sold on prescription only,0.0708,0.4761,other
+practice_0_2,Rx only,0.0566,0.5841,other
+practice_0_2,Date 02/2028,0.046,0.7009,other
+practice_0_2,Aden Healthcare,0.0796,0.7681,company
+practice_0_2,Exp:,0.0472,0.7047,other
+practice_0_3,Unicif,0.1643,0.0766,name
+practice_0_3,Cefixime 200mg,0.0606,0.2536,ingredient
+practice_0_3,Ofloxacin 200mg,0.0845,0.311,ingredient
+practice_0_3,10 x 10 Capsules,0.0447,0.4434,other
+practice_0_3,Date 08/2028,0.0638,0.5215,other
+practice_0_3,Reg: No. 023913,0.0654,0.6268,other
+practice_0_3,20 Film Coated Tablets,0.0766,0.7113,other
+practice_0_3,Uniphar Biotech Private Limited,0.1021,0.7943,company
+practice_0_3,Exp.,0.0746,0.5265,other
+practice_0_4,ENDOMART G 1MG/SOOMG TABLET SR,0.0849,0.0507,name
+practice_0_4,Glimepiride,0.0849,0.1671,ingredient
+practice_0_4,Metformin 50Omg,0.0877,0.2548,ingredient
+practice_0_4,10 x 10 Capsules,0.0575,0.3548,other
+practice_0_4,Date 09/2028,0.0575,0.4329,other
+practice_0_4,Protect from light and moisture,0.0575,0.5082,other
+practice_0_4,Net content 60 ml,0.0521,0.5904,other
+practice_0_4,Mfg: Date 07/2026,0.0397,0.6562,other
+practice_0_4,For oral use,0.0589,0.7425,other
+practice_0_4,10,0.0274,0.8315,company
+practice_0_4,Drug Mart,0.0452,0.8247,company
+practice_0_4,1mg,0.0833,0.1755,ingredient
+practice_0_4,Exp.,0.0668,0.4289,other
+practice_0_5,For oral use,0.0377,0.081,other
+practice_0_5,Net content 60 ml,0.0377,0.1676,other
+practice_0_5,MRP. Rs. 36339,0.049,0.2411,other
+practice_0_5,To be sold on prescription only,0.1168,0.3315,other
+practice_0_5,SOYSEC,0.1055,0.4595,name
+practice_0_5,Isoxsuprine,0.0716,0.6064,ingredient
+practice_0_5,Exp. Date 05/2028,0.0716,0.7006,other
+practice_0_5,Asterisk Laboratories India Pvt Ltd,0.0603,0.806,company
+practice_0_5,40mg,0.0768,0.601,ingredient
+practice_0_6,Alkem Laboratories Ltd,0.0777,0.1098,company
+practice_0_6,Zedflam 50 mg/10 mg Tablet,0.1784,0.1357,name
+practice_0_6,Diclofenac,0.0747,0.2988,ingredient
+practice_0_6,Serratiopeptidase,0.0625,0.4009,ingredient
+practice_0_6,Protect from light and moisture,0.096,0.4604,other
+practice_0_6,out of the reach of children,0.0945,0.5412,other
+practice_0_6,Rx only,0.061,0.6418,other
+practice_0_6,MRP. Rs. 99623,0.0457,0.7317,other
+practice_0_6,20 Film Coated Tablets,0.0625,0.8064,other
+practice_0_6,5Omg,0.082,0.3111,ingredient
+practice_0_6,10mg,0.0575,0.4133,ingredient
+practice_0_6,Keep,0.0759,0.5261,other
+practice_0_7,Novalife Healthcare,0.0718,0.0678,company
+practice_0_7,ACELIV,0.1016,0.1653,name
+practice_0_7,Aceclofenac,0.0447,0.2751,ingredient
+practice_0_7,Paracetamol,0.0921,0.3266,ingredient
+practice_0_7,To be sold,0.0542,0.4268,other
+practice_0_7,prescription only,0.061,0.4472,other
+practice_0_7,Date 09/2028,0.042,0.4905,other
+practice_0_7,M.RP.,0.065,0.5854,other
+practice_0_7,Rs,0.0542,0.6003,other
+practice_0_7,76218,0.0596,0.603,other
+practice_0_7,20 Film Coated Tablets,0.0854,0.6545,other
+practice_0_7,Net content 60 ml,0.0542,0.7222,other
+practice_0_7,Protect from light and moisture,0.084,0.7832,other
+practice_0_7,1OOmg,0.0525,0.278,ingredient
+practice_0_7,325mg,0.1041,0.3402,ingredient
+practice_0_7,on,0.0442,0.4406,other
+practice_0_7,EP,0.0417,0.4866,other
+practice_0_8,Itroden,0.198,0.099,name
+practice_0_8,Itraconazole,0.0772,0.297,ingredient
+practice_0_8,For oral use,0.0396,0.4376,other
+practice_0_8,Store below 25 €,0.101,0.5129,other
+practice_0_8,Shake well before use,0.1069,0.6535,other
+practice_0_8,Daniyal,0.0634,0.7564,company
+practice_0_8,Private Limited,0.0634,0.7703,company
+practice_0_8,100mg,0.0966,0.3012,ingredient
+practice_0_8,Pharma,0.0687,0.7587,company
+practice_0_9,Lupin Ltd,0.0545,0.0852,company
+practice_0_9,Mfg: Date 02/2026,0.0716,0.1687,other
+practice_0_9,Store below 25 C,0.0647,0.2675,other
+practice_0_9,Cefalexin 750mg,0.0733,0.3509,ingredient
+practice_0_9,Rx only,0.0341,0.4617,other
+practice_0_9,Batch No. B12O14,0.0545,0.5383,other
+practice_0_9,Dosage: as directed by the,0.0903,0.6303,other
+practice_0_9,physician,0.109,0.6116,other
+practice_0_9,Ceff 750mg Tablet ER,0.1635,0.7291,name
+practice_0_10,Lupin Ltd,0.0675,0.1029,company
+practice_0_10,Tonact 20-EZ Tablet,0.1518,0.1737,name
+practice_0_10,Atorvastatin,0.0894,0.344,ingredient
+practice_0_10,Ezetimibe,0.0624,0.4418,ingredient
+practice_0_10,Exp. Date 01/2028,0.0556,0.5245,other
+practice_0_10,Rx only,0.0641,0.6391,other
+practice_0_10,Net content 60 ml,0.0472,0.7116,other
+practice_0_10,Store below 25 €,0.0809,0.7723,other
+practice_0_10,20mg,0.1144,0.3442,ingredient
+practice_0_10,1Omg,0.0805,0.4437,ingredient
+practice_0_11,Mendcure Life Sciences Pvt Ltd,0.1356,0.0694,company
+practice_0_11,TELMEND-CH,0.2082,0.1893,name
+practice_0_11,Telmisartan,0.0647,0.3896,ingredient
+practice_0_11,Chlorthalidone 6.,0.0868,0.4196,ingredient
+practice_0_11,30 Tablets,0.0457,0.5931,other
+practice_0_11,Rvonky,0.0331,0.5899,other
+practice_0_11,No. 083433,0.0662,0.683,other
+practice_0_11,For oral use,0.0568,0.765,other
+practice_0_11,4Omg,0.0675,0.3976,ingredient
+practice_0_11,25mg,0.0801,0.4465,ingredient
+practice_0_11,Reg:,0.0833,0.6673,other
+practice_0_12,Medicraft,0.069,0.1229,company
+practice_0_12,Nimol Tablet,0.2104,0.1987,name
+practice_0_12,Nimesulide,0.0724,0.4007,ingredient
+practice_0_12,Paracetamol,0.0926,0.4512,ingredient
+practice_0_12,No. 037518,0.0707,0.6111,other
+practice_0_12,M.RP. Rs. 49733,0.0724,0.6481,other
+practice_0_12,For oral use,0.0724,0.7694,other
+practice_0_12,Group,0.0787,0.1332,company
+practice_0_12,100mg,0.0855,0.4093,ingredient
+practice_0_12,so0mg,0.1075,0.4631,ingredient
+practice_0_12,Reg:,0.0804,0.5962,other
+practice_0_13,Olamic Healthcare,0.0651,0.0778,company
+practice_0_13,MEGADAY-0,0.1714,0.1778,name
+practice_0_13,Magaldrate 540mg,0.1095,0.3333,ingredient
+practice_0_13,Simethicone S0mg,0.0651,0.4683,ingredient
+practice_0_13,Date 08/2026,0.0794,0.5397,other
+practice_0_13,Rx only,0.0413,0.6571,other
+practice_0_13,Batch No. B44344,0.0698,0.7159,other
+practice_0_13,10 x [0 Capsules,0.0476,0.8063,other
+practice_0_13,Mfg:,0.0901,0.5478,other
+practice_0_14,Protect Irom Iighl and molsture,0.0555,0.075,other
+practice_0_14,Date 09/2028,0.045,0.1439,other
+practice_0_14,out of the reach of children,0.063,0.2234,other
+practice_0_14,Batch,0.06,0.3058,other
+practice_0_14,B57065,0.063,0.3148,other
+practice_0_14,Shake well before use,0.048,0.3748,other
+practice_0_14,40 Injection,0.1514,0.4738,name
+practice_0_14,For oral use,0.078,0.6177,other
+practice_0_14,Esomeprazole,0.0945,0.6867,ingredient
+practice_0_14,IGP Medventures Pvt Ltd,0.084,0.8006,company
+practice_0_14,Exp:,0.052,0.1352,other
+practice_0_14,Keep,0.0642,0.2101,other
+practice_0_14,No.,0.0655,0.3076,other
+practice_0_14,Esogp,0.1513,0.4574,name
+practice_0_14,40mg,0.0987,0.6973,ingredient
+practice_0_15,Minova Life Sciences Pvt Ltd,0.0765,0.0651,company
+practice_0_15,Protect from light and moisture,0.1186,0.1314,other
+practice_0_15,10 X10 Capsules,0.0625,0.2041,other
+practice_0_15,Chlordiazepoxide IOmg,0.1148,0.2768,ingredient
+practice_0_15,as,0.0332,0.4184,other
+practice_0_15,directed by the,0.0651,0.3903,other
+practice_0_15,Dosage:,0.0408,0.4235,other
+practice_0_15,20 Film Coated Tablets,0.0842,0.4656,other
+practice_0_15,Batch No. B38421,0.0497,0.5459,other
+practice_0_15,Exp. Date 02/2028,0.0778,0.6212,other
+practice_0_15,Amitriptyline 25mg,0.0867,0.6977,ingredient
+practice_0_15,AMITRAC-CZ,0.1416,0.7449,name
+practice_0_15,physician,0.0681,0.3716,other
+practice_0_16,Zetcet Syrup,0.209,0.0886,name
+practice_0_16,Cetirizine Smg/Sml,0.1137,0.2391,ingredient
+practice_0_16,Protect from light and moisture,0.0903,0.3896,other
+practice_0_16,Date 03/2026,0.0819,0.4883,other
+practice_0_16,No. 066334,0.0753,0.6037,other
+practice_0_16,Batch No. B4409,0.0936,0.704,other
+practice_0_16,Sun Life Sciences Pvt Ltd,0.0736,0.7843,company
+practice_0_16,Mfg:,0.0967,0.4767,other
+practice_0_16,Reg.,0.09,0.5938,other
+practice_0_17,For oral use,0.0541,0.1063,other
+practice_0_17,To be sold on,0.0933,0.1978,other
+practice_0_17,prescription only,0.1138,0.1735,other
+practice_0_17,Dominol,0.1194,0.3302,name
+practice_0_17,Protect from light and moisture,0.0504,0.4627,other
+practice_0_17,30 Tablets,0.0578,0.5056,other
+practice_0_17,Domperidone NA,0.1381,0.6194,ingredient
+practice_0_17,Stanford Biotech Pvt Ltd,0.0989,0.7313,company
+practice_0_18,Cachet Pharmaceuticals Pvt Ltd,0.0963,0.0823,company
+practice_0_18,NE Forte Tablet,0.1751,0.1926,name
+practice_0_18,Levo-carnitine,0.0858,0.3975,ingredient
+practice_0_18,Coenzyme Q10,0.0718,0.5201,ingredient
+practice_0_18,No. 083382,0.0858,0.6095,other
+practice_0_18,Batch No: B2o670,0.0665,0.7075,other
+practice_0_18,RA only,0.042,0.7916,other
+practice_0_18,500mg,0.1012,0.403,ingredient
+practice_0_18,1OOmg,0.0801,0.5239,ingredient
+practice_0_18,Reg:,0.1013,0.6026,other
+practice_0_19,Ablus Pharma,0.0753,0.0986,company
+practice_0_19,Vomus emg Oral,0.1846,0.181,name
+practice_0_19,Ondansetron Zmg/Sml,0.1344,0.3674,ingredient
+practice_0_19,Net content 60 ml,0.0573,0.4659,other
+practice_0_19,To be sold on prescription,0.0717,0.5645,other
+practice_0_19,only,0.0502,0.595,other
+practice_0_19,Store below 25 €,0.1237,0.6649,other
+practice_0_19,No. 047315,0.0538,0.7545,other
+practice_0_19,Drops,0.1808,0.2331,name
+practice_0_19,Reg:,0.0551,0.7475,other
+practice_0_20,Rabisort-DSR,0.1205,0.0603,name
+practice_0_20,Domperidone 30mg,0.076,0.2095,ingredient
+practice_0_20,Rabeprazole 2omg,0.0689,0.3027,ingredient
+practice_0_20,out of the reach of children,0.0531,0.3902,other
+practice_0_20,Rx only,0.0459,0.4821,other
+practice_0_20,Date 04/2026,0.0689,0.5524,other
+practice_0_20,30 Tablets,0.0373,0.637,other
+practice_0_20,Store below 25 C,0.0344,0.7001,other
+practice_0_20,For oral use,0.0373,0.7719,other
+practice_0_20,Consern Pharma Limited,0.0459,0.8407,company
+practice_0_20,Keep,0.0685,0.3861,other
+practice_0_20,Mfg:,0.0901,0.5396,other
+practice_0_21,LEBEN 400 MG/15O MG TABLET,0.13,0.0504,name
+practice_0_21,Albendazole 400mg,0.0862,0.1764,ingredient
+practice_0_21,Levamisole 150mg,0.0862,0.2745,ingredient
+practice_0_21,10 x 10 Capsules,0.0517,0.3647,other
+practice_0_21,Dosage: as directed by the physician,0.0875,0.431,other
+practice_0_21,Exp. Date 03/2028,0.0398,0.5172,other
+practice_0_21,Reg. No. 011680,0.0637,0.569,other
+practice_0_21,Rx only,0.0345,0.6419,other
+practice_0_21,20 Film Coated Tablets,0.0716,0.6923,other
+practice_0_21,MDC Pharmaceuticals Pvt Ltd,0.0875,0.7732,company
+practice_0_22,Blecef-LB Tablet,0.1542,0.0608,name
+practice_0_22,Cefixime,0.0707,0.232,ingredient
+practice_0_22,Lactobacillus 6oMillion spores,0.0806,0.3013,ingredient
+practice_0_22,Mfg: Date 02/2026,0.0736,0.3762,other
+practice_0_22,Shake well,0.0693,0.4512,other
+practice_0_22,use,0.0424,0.4894,other
+practice_0_22,M.R.P. Rs. 11484,0.0622,0.5644,other
+practice_0_22,out of the reach of children,0.0877,0.6492,other
+practice_0_22,30 Tablets,0.058,0.7256,other
+practice_0_22,Blesslife healthcare,0.0849,0.7808,company
+practice_0_22,200mg,0.0903,0.2335,ingredient
+practice_0_22,before,0.0733,0.4641,other
+practice_0_22,Keep,0.0747,0.6338,other
+practice_0_23,Pecidom,0.0756,0.0661,name
+practice_0_23,Domperidone,0.0646,0.1843,ingredient
+practice_0_23,Pantoprazole,0.0756,0.2756,ingredient
+practice_0_23,Shake well before use,0.0598,0.3795,other
+practice_0_23,20 Film Coated Tablets,0.0409,0.4598,other
+practice_0_23,Reg: No. 044727,0.0457,0.5449,other
+practice_0_23,30 Tablets,0.0409,0.6079,other
+practice_0_23,out ofthe reach of children,0.0441,0.6803,other
+practice_0_23,Store below 25 €,0.0472,0.7591,other
+practice_0_23,Brukem Life Care,0.0441,0.8252,company
+practice_0_23,1Omg,0.0704,0.1766,ingredient
+practice_0_23,40mg,0.0816,0.2663,ingredient
+practice_0_23,Keep,0.0452,0.6868,other
+practice_0_24,Keep out of the reach of children,0.0632,0.0719,other
+practice_0_24,Protect from light and moisture,0.0456,0.1754,other
+practice_0_24,Norethisterone 5mg,0.0982,0.2351,ingredient
+practice_0_24,None Smg Tablet,0.1684,0.3544,name
+practice_0_24,Date 06/2028,0.0456,0.5298,other
+practice_0_24,Batch No. B62752,0.0491,0.6,other
+practice_0_24,Date 07/2026,0.0772,0.7035,other
+practice_0_24,Netprime Pharma Pvt Ltd,0.0719,0.7965,company
+practice_0_24,Exp.,0.0557,0.5248,other
+practice_0_24,Mfg_,0.0943,0.6897,other
+practice_0_25,Cem 1500 1000 mg/500 mg Injection,0.1121,0.0696,name
+practice_0_25,Ceftriaxone 1000mg,0.0866,0.1902,ingredient
+practice_0_25,Sulbactam S0Omg,0.073,0.2971,ingredient
+practice_0_25,Rx only,0.0407,0.3871,other
+practice_0_25,MRP. Rs. 90420,0.0628,0.4686,other
+practice_0_25,To be sold on prescription only,0.0679,0.5518,other
+practice_0_25,30 Tablets,0.034,0.6469,other
+practice_0_25,Mfg: Date 06/2026,0.0509,0.7131,other
+practice_0_25,Swiss Pharma Pvt Ltd,0.0492,0.8065,company
+practice_0_26,Mankind Pharma Ltd,0.0842,0.1437,company
+practice_0_26,Mahabend,0.154,0.2156,name
+practice_0_26,Tablet,0.1253,0.2772,name
+practice_0_26,Albendazole_,0.0986,0.345,ingredient
+practice_0_26,Net content 60 ml,0.1068,0.4723,other
+practice_0_26,Batch No. B85449,0.0616,0.5996,other
+practice_0_26,oral use,0.0739,0.7248,other
+practice_0_26,400mg,0.1784,0.2363,ingredient
+practice_0_26,A0Omg,0.1001,0.3637,ingredient
+practice_0_26,For,0.0733,0.7067,other
+practice_0_27,ALOCET-XL,0.1165,0.1129,name
+practice_0_27,Cetirizine 2.Smg/Sml,0.1147,0.2276,ingredient
+practice_0_27,Ambroxol 3Omg/Sml,0.1237,0.3333,ingredient
+practice_0_27,MR.P. Rs. 67426,0.0502,0.4803,other
+practice_0_27,To be sold on,0.0573,0.5771,other
+practice_0_27,prescription only,0.0735,0.5591,other
+practice_0_27,Batch No. B67519,0.0896,0.6595,other
+practice_0_27,Viilbery Healthcare Pvt Ltd,0.1111,0.7473,company
+practice_0_28,Formulation Pvt Ltd,0.0928,0.0912,company
+practice_0_28,Reliance,0.0651,0.1287,company
+practice_0_28,Depsert,0.1645,0.2215,name
+practice_0_28,Sertraline 5Omg,0.1075,0.3599,ingredient
+practice_0_28,To be,0.0456,0.4951,other
+practice_0_28,on,0.0391,0.4886,other
+practice_0_28,prescription only,0.0733,0.4577,other
+practice_0_28,Batch No. 836973,0.0537,0.5505,other
+practice_0_28,Net content 60 ml,0.0847,0.5928,other
+practice_0_28,30 Tablets,0.0423,0.7329,other
+practice_0_28,Shake well before use,0.0619,0.7736,other
+practice_0_28,sold,0.0534,0.4831,other
+practice_0_29,Timokine Eye Drop,0.1916,0.0785,name
+practice_0_29,Timolol 0.5% wlv,0.0912,0.2701,ingredient
+practice_0_29,M.R.P_,0.073,0.4142,other
+practice_0_29,Rs. 42225,0.0766,0.4106,other
+practice_0_29,Rx only,0.0693,0.5164,other
+practice_0_29,Protect from light and moisture,0.0675,0.6168,other
+practice_0_29,Batch No. B57538,0.0584,0.7153,other
+practice_0_29,Kinetic Lifescience (OPC) Pvt Ltd,0.0474,0.8212,company
+practice_0_30,For oral use,0.0846,0.1024,other
+practice_0_30,Metromax-XL,0.2047,0.2185,name
+practice_0_30,Net content 60 ml,0.0512,0.4331,other
+practice_0_30,No. 033993,0.0965,0.5177,other
+practice_0_30,Metoprolol Succinate 23.75mg,0.1122,0.6299,ingredient
+practice_0_30,Akumentis Healthcare,0.065,0.75,company
+practice_0_30,Reg:,0.096,0.5376,other
+practice_0_30,Ltd,0.0537,0.7468,company
+practice_0_31,TRUCEF 0 DRY SYRUP,0.1737,0.0513,name
+practice_0_31,Cefixime,0.0882,0.1829,ingredient
+practice_0_31,Ofloxacin,0.0895,0.3105,ingredient
+practice_0_31,Protect from light and moisture,0.0803,0.3882,other
+practice_0_31,No. 038161,0.0697,0.4921,other
+practice_0_31,Batch No. B64725,0.0632,0.5697,other
+practice_0_31,Mfg_,0.0395,0.6447,other
+practice_0_31,Date 02/2026,0.05,0.6487,other
+practice_0_31,Net content 60 ml,0.0803,0.6816,other
+practice_0_31,MRP Rs. 89232,0.0382,0.7711,other
+practice_0_31,Shrion Pharmaceuticals,0.0539,0.7987,company
+practice_0_31,50mg,0.1011,0.1948,ingredient
+practice_0_31,5Omg,0.1011,0.3238,ingredient
+practice_0_31,Reg:,0.0707,0.4844,other
+practice_0_32,Etopix TH 60mg/4mg Tablet,0.1036,0.0644,name
+practice_0_32,Etoricoxib 6Omg,0.0784,0.1611,ingredient
+practice_0_32,Thiocolchicoside 4mg,0.0672,0.2689,ingredient
+practice_0_32,Rx only,0.0448,0.3585,other
+practice_0_32,To be sold on prescription only,0.0518,0.4244,other
+practice_0_32,Protect from light and moisture,0.0588,0.5112,other
+practice_0_32,Shake well before use,0.0364,0.591,other
+practice_0_32,Batch No. B99848,0.0742,0.6569,other
+practice_0_32,20 Film Coated Tablets,0.0504,0.7409,other
+practice_0_32,3D Healthcare,0.0588,0.8361,company
+practice_0_33,Cipla Ltd,0.0408,0.0873,company
+practice_0_33,Dytor,0.1135,0.1456,name
+practice_0_33,Spironolactone 5omg,0.0713,0.3028,ingredient
+practice_0_33,Torasemide 2Omg,0.0975,0.3755,ingredient
+practice_0_33,20 Film Coated Tablets,0.0466,0.4774,other
+practice_0_33,10 x 10 Capsules,0.0626,0.5153,other
+practice_0_33,Net content 60 ml,0.0757,0.6259,other
+practice_0_33,Date,0.0378,0.7424,other
+practice_0_33,02/2028,0.0597,0.7234,other
+practice_0_33,To be sold on,0.0699,0.7918,other
+practice_0_33,prescription only,0.0888,0.77,other
+practice_0_33,Exp.,0.0549,0.7411,other
+practice_0_34,Kosmed Formulations,0.0645,0.1006,company
+practice_0_34,Store below 25 €,0.0991,0.1525,other
+practice_0_34,MRP. Rs. 98687,0.0786,0.261,other
+practice_0_34,Glimepiride Zmg,0.1211,0.3506,ingredient
+practice_0_34,Metformin 500mg,0.1053,0.4701,ingredient
+practice_0_34,For,0.0409,0.6321,other
+practice_0_34,use,0.0377,0.6226,other
+practice_0_34,Koglim M 2mg/boOmg Tablet,0.1965,0.6321,name
+practice_0_34,Rx only,0.0472,0.7642,other
+practice_0_34,oral,0.05,0.6204,other
+practice_0_35,Biocore,0.056,0.1073,company
+practice_0_35,Pharmaceuticals,0.0855,0.07,company
+practice_0_35,Etizip,0.14,0.182,name
+practice_0_35,Etizolam 0.25mg,0.0622,0.3406,ingredient
+practice_0_35,10 X 10 Capsules,0.07,0.4417,other
+practice_0_35,MRP: Rs: 70834,0.0747,0.5148,other
+practice_0_35,Store below 25 €,0.0747,0.5941,other
+practice_0_35,Mfg: Date 03/2026,0.0871,0.6501,other
+practice_0_35,Rx only,0.0684,0.776,other
+practice_0_36,Mactor,0.1419,0.0902,name
+practice_0_36,Atorvastatin 1Omg,0.0952,0.2504,ingredient
+practice_0_36,Aspirin 75mg,0.0668,0.3706,ingredient
+practice_0_36,Net content 60 ml,0.0718,0.4691,other
+practice_0_36,Rx only,0.0401,0.571,other
+practice_0_36,MRP Rs: 55007,0.0534,0.6377,other
+practice_0_36,Reg No. 067260,0.0518,0.7245,other
+practice_0_36,Macleods Pharmaceuticals Pvt Ltd,0.0668,0.8097,company
+practice_0_37,TENILEY,0.1641,0.0836,name
+practice_0_37,Teneligliptin 20mg,0.0866,0.2538,ingredient
+practice_0_37,Rx only,0.0608,0.3328,other
+practice_0_37,Keep out of the reach of children,0.0927,0.4195,other
+practice_0_37,20 Film Coated Tablets,0.0608,0.5091,other
+practice_0_37,30 Tablets,0.0729,0.6201,other
+practice_0_37,Protect from light and moisture,0.114,0.6717,other
+practice_0_37,Katzung Pharmaceuticals Pvt Ltd,0.1155,0.772,company
+practice_0_38,Niktech Healthcare,0.0585,0.0692,company
+practice_0_38,Dosage: as directed by the physician,0.0662,0.16,other
+practice_0_38,Shake well before use,0.0877,0.2415,other
+practice_0_38,TECHMOX DRY SYRUP,0.1415,0.3123,name
+practice_0_38,Keep out of the reach of children,0.0738,0.44,other
+practice_0_38,Amoxycillin 2oomg,0.1138,0.52,ingredient
+practice_0_38,To be sold on prescription only,0.0754,0.6231,other
+practice_0_38,Clavulanic Acid 28.5mg,0.0692,0.7123,ingredient
+practice_0_38,30 Tablets,0.0631,0.7938,other
+practice_0_39,Shatayushi Healthcare Pvt Ltd,0.0576,0.0857,company
+practice_0_39,Acenate Forte,0.0688,0.1629,name
+practice_0_39,4mg/10omg/325mg Tablet,0.1081,0.118,name
+practice_0_39,Thiocolchicoside 4mg,0.0927,0.236,ingredient
+practice_0_39,Aceclofenac 100mg,0.0688,0.3202,ingredient
+practice_0_39,Exp. Date 02/2028,0.0421,0.4017,other
+practice_0_39,Reg: No. 098878,0.0562,0.5014,other
+practice_0_39,MR.P. Rs. 90973,0.0688,0.5576,other
+practice_0_39,20 Film Coated Tablets,0.0534,0.6643,other
+practice_0_39,To be sold on prescription only,0.0702,0.7247,other
+practice_0_39,Dosage: as,0.0281,0.8244,other
+practice_0_39,directed by the physician,0.0449,0.8048,other
+practice_0_40,RZXON 1OOOMG INJECTION,0.1418,0.0737,name
+practice_0_40,Ceftriaxone 1000mg,0.1418,0.2468,ingredient
+practice_0_40,To be sold on prescription only,0.0884,0.3867,other
+practice_0_40,20 Film Coated Tablets,0.0737,0.488,other
+practice_0_40,10 > 10 Capsules,0.0442,0.5985,other
+practice_0_40,Date 06/2028,0.0718,0.6851,other
+practice_0_40,Rachit Medi Sciences,0.0773,0.7827,company
+practice_0_40,Exp.,0.0935,0.6742,other
+practice_0_41,Malazole 2Smg/500mg Tablet,0.1845,0.0773,name
+practice_0_41,Pyrimethamine,0.0791,0.2496,ingredient
+practice_0_41,Sulfamethoxazole 5oomg,0.1617,0.3409,ingredient
+practice_0_41,Protect from light and moisture,0.0844,0.4921,other
+practice_0_41,20 Film Coated Tablets,0.0967,0.587,other
+practice_0_41,Net content 60 ml,0.0861,0.6942,other
+practice_0_41,TOSC International Pvt Ltd,0.0685,0.7944,company
+practice_0_41,25mg,0.0893,0.2585,ingredient
+practice_0_42,Shake well before use,0.0931,0.0702,other
+practice_0_42,Helsol,0.159,0.1734,name
+practice_0_42,Rx only,0.0516,0.3539,other
+practice_0_42,MRP.,0.0573,0.4054,other
+practice_0_42,71315,0.0573,0.4198,other
+practice_0_42,Store below 25 €,0.0616,0.4742,other
+practice_0_42,To be sold on prescription,0.0716,0.5501,other
+practice_0_42,only,0.0516,0.5831,other
+practice_0_42,Disodium Hydrogen Citrate 1.25gm,0.0989,0.6189,ingredient
+practice_0_42,Net content 60 ml,0.063,0.712,other
+practice_0_42,Health Guard India Pvt Ltd,0.1103,0.7751,company
+practice_0_42,Syrup,0.2105,0.1949,name
+practice_0_42,Rs.,0.054,0.4157,other
+practice_0_43,OMILINK,0.1087,0.0855,name
+practice_0_43,Omeprazole,0.0971,0.2101,ingredient
+practice_0_43,Rx only,0.0899,0.3348,other
+practice_0_43,No. 011509,0.0623,0.4188,other
+practice_0_43,Shake well before use,0.0754,0.4986,other
+practice_0_43,Protect from light and moisture,0.1145,0.5507,other
+practice_0_43,Exp_,0.0348,0.6319,other
+practice_0_43,01/2028,0.0348,0.6406,other
+practice_0_43,Batch No. B13514,0.058,0.7449,other
+practice_0_43,Greek Pharma,0.0899,0.7739,company
+practice_0_43,20mg,0.0969,0.2247,ingredient
+practice_0_43,Reg:,0.0765,0.403,other
+practice_0_43,Date,0.0386,0.6321,other
+practice_0_44,Cefrik 200mg Tablet,0.1942,0.075,name
+practice_0_44,Cefixime 200mg,0.0769,0.2615,ingredient
+practice_0_44,Shake well before use,0.0692,0.3712,other
+practice_0_44,10 x 10 Capsules,0.0712,0.4808,other
+practice_0_44,out of the reach of children,0.0923,0.5769,other
+practice_0_44,Date 04/2028,0.0538,0.6923,other
+practice_0_44,Medcover Pharmaceuticals (OPC) Private Limited,0.0769,0.775,company
+practice_0_44,Keep,0.1016,0.5675,other
+practice_0_44,Exp:,0.0588,0.6908,other
+practice_0_45,Rifaking,0.1953,0.0663,name
+practice_0_45,Rifaximin 550mg,0.0986,0.2706,ingredient
+practice_0_45,10 x 10 Capsules,0.0466,0.3907,other
+practice_0_45,Rx only,0.0645,0.4821,other
+practice_0_45,Shake well before use,0.0681,0.5609,other
+practice_0_45,Protect from light and moisture,0.0753,0.6685,other
+practice_0_45,Skiptuit Healthcare,0.0968,0.776,company
+practice_0_46,Safedox-CV Tablet,0.1833,0.0727,name
+practice_0_46,Cefpodoxime Proxetil 200mg,0.1043,0.2512,ingredient
+practice_0_46,Clavulanic Acid 125mg,0.0569,0.3618,ingredient
+practice_0_46,Dosage: as directed by the physician,0.0648,0.4313,other
+practice_0_46,Store below 25 €,0.0664,0.5103,other
+practice_0_46,Keep out of the reach of children,0.09,0.6161,other
+practice_0_46,To be sold 0n prescription only,0.0569,0.7156,other
+practice_0_46,Sun Life Sciences Pvt Ltd,0.0821,0.7836,company
+practice_0_47,KIOSTAT,0.1889,0.0961,name
+practice_0_47,Atorvastatin 1Omg,0.1164,0.2614,ingredient
+practice_0_47,Net content 60 ml,0.054,0.3912,other
+practice_0_47,Store below 25 €,0.0877,0.5059,other
+practice_0_47,Reg: No. 057281,0.1282,0.5717,other
+practice_0_47,Rx only,0.0438,0.7049,other
+practice_0_47,Health Care Pvt Ltd,0.0641,0.7808,company
+practice_0_47,Kiosence,0.0489,0.8044,company
+practice_0_48,10 x 10 Capsules,0.0405,0.0841,other
+practice_0_48,Amoxycillin,0.0935,0.1604,ingredient
+practice_0_48,Q-CLAV,0.162,0.2679,name
+practice_0_48,Date 08/2028,0.067,0.4455,other
+practice_0_48,Mfg. Date 02/2026,0.0592,0.5405,other
+practice_0_48,Dosage: as directed by the physician,0.0748,0.6044,other
+practice_0_48,Clavulanic Acid 125mng,0.1386,0.6776,ingredient
+practice_0_48,Innokon Laboratories Pvt Ltd,0.0826,0.7804,company
+practice_0_48,s0Omg,0.0963,0.1715,ingredient
+practice_0_48,Exp.,0.0712,0.4348,other
+practice_0_49,20 Film Coated Tablets,0.0735,0.0643,other
+practice_0_49,30 Tablets,0.049,0.1501,other
+practice_0_49,Mfg: Date 01/2026,0.0459,0.2328,other
+practice_0_49,Dosage: as directed by the physician,0.1026,0.291,other
+practice_0_49,Store below 25 C,0.0613,0.3997,other
+practice_0_49,Seronax,0.098,0.51,name
+practice_0_49,Reg. No. 053973,0.0842,0.6248,other
+practice_0_49,Duloxetine 4Omg,0.075,0.7259,ingredient
+practice_0_49,Ryon Pharma,0.0597,0.8162,company
+practice_0_50,Indica Laboratories Pvt Ltd,0.0768,0.0974,company
+practice_0_50,SULFAQUIN,0.1873,0.176,name
+practice_0_50,Quinine 30omg,0.1142,0.3577,ingredient
+practice_0_50,Protect from light and moisture,0.0843,0.4682,other
+practice_0_50,For oral use,0.0749,0.5637,other
+practice_0_50,as,0.03,0.676,other
+practice_0_50,directed by the physician,0.0581,0.6648,other
+practice_0_50,To be sold on prescription only,0.0899,0.7566,other
+practice_0_50,Dosage:,0.0576,0.6557,other
+practice_0_51,Adegen Pharma Private Limited,0.0802,0.066,company
+practice_0_51,Itozac,0.1132,0.1965,name
+practice_0_51,Itraconazole 200mg,0.1022,0.3255,ingredient
+practice_0_51,Exp. Date 07/2028,0.0818,0.4403,other
+practice_0_51,No. 031632,0.044,0.5346,other
+practice_0_51,To be sold on,0.0597,0.6431,other
+practice_0_51,prescription only,0.0818,0.6274,other
+practice_0_51,MRP,0.066,0.7123,other
+practice_0_51,Rs. 83429,0.0692,0.7028,other
+practice_0_51,30 Tablets,0.0519,0.8097,other
+practice_0_51,Reg:,0.0561,0.5364,other
+practice_0_52,RABNORAB-LS CAPSULE SR,0.0931,0.0591,name
+practice_0_52,Levosulpiride,0.0384,0.1876,ingredient
+practice_0_52,Rabeprazole 2omg,0.0798,0.2585,ingredient
+practice_0_52,To be sold on prescription only,0.0798,0.3575,other
+practice_0_52,3o Tablets,0.0384,0.449,other
+practice_0_52,Batch No.B12281,0.0473,0.514,other
+practice_0_52,Rx only,0.0561,0.5982,other
+practice_0_52,Mfg: Date 04/2026,0.0414,0.6706,other
+practice_0_52,Store below 25 €,0.0561,0.7518,other
+practice_0_52,Spark Blcss Plara,0.0384,0.836,company
+practice_0_52,7smg,0.0512,0.1849,ingredient
+practice_0_53,URITOR,0.1235,0.1379,name
+practice_0_53,Torasemide 1Omg,0.1337,0.286,ingredient
+practice_0_53,Shake well before use,0.0823,0.4342,other
+practice_0_53,Rx only,0.0617,0.5514,other
+practice_0_53,For aral use,0.037,0.6605,other
+practice_0_53,Salvia Labs Pvt Ltd,0.1029,0.7202,company
+practice_0_54,Etrosa 9mg Tablet,0.1882,0.1122,name
+practice_0_54,Etoricoxib 9omg,0.1426,0.2586,ingredient
+practice_0_54,Shake,0.1008,0.4335,other
+practice_0_54,before use,0.0989,0.4087,other
+practice_0_54,Reg: No:,0.0989,0.5361,other
+practice_0_54,10 x [0 Capsules,0.057,0.6958,other
+practice_0_54,Private Limited,0.0703,0.7034,company
+practice_0_54,Sachio Pharma Bangalore,0.0856,0.7224,company
+practice_0_54,well,0.0895,0.4277,other
+practice_0_54,059416,0.1093,0.5081,other
+practice_0_55,LEKADOL [OOOMG TABLET,0.1078,0.0777,name
+practice_0_55,Paracetamol |OOOmg,0.0583,0.2173,ingredient
+practice_0_55,Store below 25 €,0.0777,0.2986,other
+practice_0_55,Mfg: Date 05/2026,0.0636,0.4081,other
+practice_0_55,20 Film Coated Tablets,0.0495,0.5018,other
+practice_0_55,10 x 10 Capsules,0.0972,0.5795,other
+practice_0_55,Protect from light and moisture,0.0919,0.6996,other
+practice_0_55,Mofro Pharmaceuticals Pvt Ltd,0.053,0.8092,company
+practice_0_56,METCY,0.1811,0.1083,name
+practice_0_56,Metoprolol Succinate 23.75mg,0.1594,0.2894,ingredient
+practice_0_56,Exp. Date 02/2028,0.0827,0.4291,other
+practice_0_56,Shake well before use,0.065,0.5433,other
+practice_0_56,Batch No. Bl680,0.0965,0.6378,other
+practice_0_56,CM R Life Sciences,0.0571,0.7461,company
+practice_0_57,Meflux,0.1214,0.0877,name
+practice_0_57,Magaldrate 400mg,0.0877,0.2277,ingredient
+practice_0_57,Simethicone 2Omg,0.1029,0.3221,ingredient
+practice_0_57,out of the reach of children,0.0489,0.4536,other
+practice_0_57,20 Film Coated Tablets,0.0438,0.5464,other
+practice_0_57,For oral use,0.0422,0.6256,other
+practice_0_57,Shake well before use,0.0624,0.7049,other
+practice_0_57,Geneda Pharma,0.0675,0.8044,company
+practice_0_57,Keep,0.055,0.4573,other
+practice_0_58,Pantact 20 Tablet,0.184,0.0886,name
+practice_0_58,Pantoprazole ZOmg,0.1175,0.2896,ingredient
+practice_0_58,30 Tablets,0.0511,0.4157,other
+practice_0_58,For oral use,0.0698,0.5111,other
+practice_0_58,Batch No. B60396,0.0971,0.5451,other
+practice_0_58,Mfg: Date 08/2026,0.1175,0.6712,other
+practice_0_58,Active,0.0341,0.7922,company
+practice_0_58,Healthcare,0.0545,0.77,company
+practice_0_59,RELIPRA,0.1157,0.1085,name
+practice_0_59,Rabeprazole 2Omg,0.1248,0.2333,ingredient
+practice_0_59,Itopride 150mg,0.1248,0.3418,ingredient
+practice_0_59,Rx only,0.0904,0.4774,other
+practice_0_59,Net content 60 ml,0.0579,0.6112,other
+practice_0_59,Shake well before use,0.0506,0.6835,other
+practice_0_59,Relphia Lifesciences,0.0886,0.7613,company
+practice_0_60,Coral,0.0493,0.1252,company
+practice_0_60,Pharmaceuticals P Ltd,0.0816,0.093,company
+practice_0_60,Batch No. B43957,0.0854,0.2201,other
+practice_0_60,MRP. Rs. 1197,0.0911,0.5123,other
+practice_0_60,Cefuroxime 7S0mg,0.1214,0.6167,ingredient
+practice_0_60,Exp. Date 05/2028,0.1233,0.704,other
+practice_0_61,Apex Laboratories Pvt,0.0603,0.0846,company
+practice_0_61,as,0.0373,0.1836,other
+practice_0_61,directed by the physician,0.089,0.1377,other
+practice_0_61,Dosage:,0.043,0.1894,other
+practice_0_61,For,0.0402,0.2984,other
+practice_0_61,usC,0.0344,0.2927,other
+practice_0_61,20 Film Coated Tablets,0.0732,0.3171,other
+practice_0_61,Promethazine Smg/sml,0.122,0.4003,ingredient
+practice_0_61,out of the reach of children,0.1076,0.4978,other
+practice_0_61,Keep,0.0703,0.5509,other
+practice_0_61,APIZINE,0.1119,0.5753,name
+practice_0_61,Exp. Date 08/2028,0.0861,0.6915,other
+practice_0_61,10 X 40,0.0402,0.8264,other
+practice_0_61,Capsules,0.0531,0.8121,other
+practice_0_61,Utd,0.0438,0.0778,company
+practice_0_61,oral,0.0455,0.2907,other
+practice_0_62,Prosem,0.0349,0.1281,company
+practice_0_62,Healthcare Private Limited,0.064,0.0961,company
+practice_0_62,Floxrest 50 Oral Suspension,0.1339,0.1528,name
+practice_0_62,Ofloxacin SOmg,0.0917,0.2518,ingredient
+practice_0_62,Mfg: Date 01/2026,0.0655,0.3639,other
+practice_0_62,30 Tablets,0.0742,0.444,other
+practice_0_62,10 x 10,0.0611,0.5284,other
+practice_0_62,Capsules,0.0801,0.5095,other
+practice_0_62,Keep out of the reach of children,0.0771,0.6346,other
+practice_0_62,Shake well before use,0.0728,0.6987,other
+practice_0_62,20 Film Coated Tablets,0.0728,0.8093,other
+practice_0_63,FOXIS 200MG TABLET,0.1152,0.0804,name
+practice_0_63,Ofloxacin 200mg,0.0585,0.2249,ingredient
+practice_0_63,Net content 60 ml,0.0439,0.3144,other
+practice_0_63,Exp. Date 04/2028,0.0658,0.3967,other
+practice_0_63,Rx only,0.0439,0.5046,other
+practice_0_63,No. 068617,0.0914,0.5777,other
+practice_0_63,20 Film Coated Tablets,0.0823,0.6965,other
+practice_0_63,Bioxis Healthcare India,0.0439,0.8154,company
+practice_0_63,Reg:,0.0965,0.5834,other
+practice_0_64,Sanomed Health Care,0.0738,0.084,company
+practice_0_64,SANOVERT,0.1338,0.187,name
+practice_0_64,Betahistine 16mg,0.0755,0.3465,ingredient
+practice_0_64,Reg. No. 080695,0.0566,0.446,other
+practice_0_64,Batch No. B33114,0.072,0.5369,other
+practice_0_64,Exp. Date 06/2028,0.0652,0.6398,other
+practice_0_64,10 x 10 Capsules,0.084,0.7324,other
+practice_0_64,Protect from light and moisture,0.0429,0.8199,other
+practice_0_65,Kanad Labs,0.0695,0.1158,company
+practice_0_65,gm,0.0599,0.1785,name
+practice_0_65,2mg/5OOmg/o Zmg Tablet,0.1226,0.1608,name
+practice_0_65,Glimepiride,0.1172,0.2589,ingredient
+practice_0_65,Metformin,0.0559,0.3692,ingredient
+practice_0_65,To be sold on prescription,0.049,0.4264,other
+practice_0_65,only,0.0327,0.4496,other
+practice_0_65,Mfg:,0.0354,0.5068,other
+practice_0_65,02/2026,0.0422,0.5095,other
+practice_0_65,For oral,0.0245,0.5381,other
+practice_0_65,out of the reach of children,0.0695,0.6213,other
+practice_0_65,Date 05/2028,0.0599,0.6798,other
+practice_0_65,Rx only,0.0545,0.7371,other
+practice_0_65,Vogway,0.1061,0.1418,name
+practice_0_65,2mg,0.0965,0.2862,ingredient
+practice_0_65,500mg,0.0637,0.3762,ingredient
+practice_0_65,Date,0.0445,0.503,other
+practice_0_65,LISE,0.0227,0.5452,ingredient
+practice_0_65,Keep,0.0528,0.6105,other
+practice_0_65,Exp.,0.0542,0.6732,other
+practice_0_66,East West Pharma,0.0894,0.093,company
+practice_0_66,Voglidase-M,0.1306,0.2272,name
+practice_0_66,Metformin,0.0948,0.3649,ingredient
+practice_0_66,Voglibose 0.,0.0733,0.4436,ingredient
+practice_0_66,Date 01/2026,0.0877,0.5617,other
+practice_0_66,For oral use,0.0787,0.6637,other
+practice_0_66,Reg. No. 030646,0.0429,0.8122,other
+practice_0_66,5o0mg,0.1178,0.3704,ingredient
+practice_0_66,3mg,0.0818,0.451,ingredient
+practice_0_66,Mfg:,0.0945,0.5512,other
+practice_0_67,Larion Life Sciences Pvt Ltd,0.0719,0.0931,company
+practice_0_67,Laricef-0,0.1275,0.1716,name
+practice_0_67,Cefixime 200mg,0.0915,0.3252,ingredient
+practice_0_67,Date 07/2028,0.0703,0.4216,other
+practice_0_67,MRP. Rs. 27344,0.0539,0.5114,other
+practice_0_67,30 Tablets,0.0833,0.6176,other
+practice_0_67,To be sold on prescription only,0.0915,0.7157,other
+practice_0_67,Net content 60 ml,0.0588,0.8154,other
+practice_0_67,Exp.,0.078,0.412,other
+practice_0_68,Xf,0.131,0.1161,name
+practice_0_68,Net content 60 ml,0.1194,0.2521,other
+practice_0_68,Date 03/2028,0.0912,0.3715,other
+practice_0_68,Rx only,0.0796,0.4909,other
+practice_0_68,Cefixime,0.063,0.5721,ingredient
+practice_0_68,30 Tablets,0.0713,0.7015,other
+practice_0_68,Accretion Pharmaceuticals,0.0896,0.7728,company
+practice_0_68,Exp,0.0859,0.36,other
+practice_0_68,200mg,0.0792,0.5773,ingredient
+practice_0_69,Sifco Pharma,0.0735,0.0833,company
+practice_0_69,Ofloxn-OZ Tablet,0.1258,0.1732,name
+practice_0_69,Ofloxacin,0.098,0.3154,ingredient
+practice_0_69,Ornidazole SOOmg,0.1078,0.4281,ingredient
+practice_0_69,Net content 60 ml,0.0686,0.5637,other
+practice_0_69,Rx only,0.0621,0.6585,other
+practice_0_69,For oral use,0.0425,0.7516,other
+practice_0_69,10 x 10,0.0425,0.8137,other
+practice_0_69,Capsules,0.0588,0.8121,other
+practice_0_69,200mg,0.1207,0.3204,ingredient
+practice_0_70,Wanesmo D 3Omg/4Omg Capsule,0.1765,0.0642,name
+practice_0_70,Domperidone 30mg,0.1159,0.2282,ingredient
+practice_0_70,Esomeprazole,0.0517,0.3405,ingredient
+practice_0_70,MRP Rs. 49205,0.1141,0.451,other
+practice_0_70,No. 033164,0.0963,0.5847,other
+practice_0_70,out of the reach of children,0.0499,0.6702,other
+practice_0_70,Arowana Healthcare,0.0963,0.7522,company
+practice_0_70,4Omg,0.0618,0.3443,ingredient
+practice_0_70,Reg:,0.1031,0.5723,other
+practice_0_70,Keep,0.0512,0.6598,other
+practice_0_71,Klorum,0.1572,0.0568,name
+practice_0_71,Chloramphenicol,0.0611,0.23,ingredient
+practice_0_71,Mig.,0.0466,0.3231,other
+practice_0_71,06/2026,0.0422,0.3275,other
+practice_0_71,10 x 10 Capsules,0.0611,0.3886,other
+practice_0_71,To be sold on prescription,0.0815,0.4687,other
+practice_0_71,only,0.0582,0.4993,other
+practice_0_71,Shake well before use,0.099,0.5633,other
+practice_0_71,Protect from light and moisture,0.1092,0.6405,other
+practice_0_71,Fae,0.0349,0.7351,other
+practice_0_71,Zydus Cadila,0.064,0.786,company
+practice_0_71,soOmng,0.0579,0.2389,ingredient
+practice_0_71,Date,0.0505,0.319,other
+practice_0_72,of the reach of children,0.1117,0.0716,other
+practice_0_72,Keep,0.0681,0.1326,other
+practice_0_72,Linezolid 600mg,0.0733,0.1937,ingredient
+practice_0_72,Shake well before use,0.0768,0.3089,other
+practice_0_72,Rx only,0.0489,0.4503,other
+practice_0_72,Mfg: Date 01/2026,0.0873,0.4712,other
+practice_0_72,Amizolid,0.2112,0.5497,name
+practice_0_72,Ambience Pharma,0.0558,0.7836,company
+practice_0_72,out,0.069,0.1217,other
+practice_0_73,Duopules,0.1397,0.1085,name
+practice_0_73,Levosalbutamol 1.25mg,0.0809,0.2518,ingredient
+practice_0_73,Ipratropium 5oomcg,0.1213,0.3658,ingredient
+practice_0_73,No. 01894,0.0901,0.4871,other
+practice_0_73,To be sold on prescription only,0.0882,0.614,other
+practice_0_73,For oral use,0.0368,0.7298,other
+practice_0_73,Elder Pharmaceuticals Ltd,0.0478,0.8015,company
+practice_0_73,Reg:,0.0952,0.502,other
+practice_0_74,ROSULESS-GOLD,0.1347,0.0911,name
+practice_0_74,Aspirin 75mg,0.1248,0.2455,ingredient
+practice_0_74,Rosuvastatin 2Omg,0.0812,0.3822,ingredient
+practice_0_74,Keep out of the reach of children,0.0594,0.4871,other
+practice_0_74,For oral use,0.0475,0.5941,other
+practice_0_74,Reg. No. 038320,0.0515,0.6535,other
+practice_0_74,Corona Remedies Pvt Ltd,0.0871,0.7545,company
+practice_0_75,CUBIX,0.097,0.0724,name
+practice_0_75,Cefuroxime,0.0984,0.1954,ingredient
+practice_0_75,10 x 10 Capsules,0.0724,0.2952,other
+practice_0_75,out of the reach of [,0.0376,0.4052,other
+practice_0_75,children,0.0391,0.411,other
+practice_0_75,Net content 60 ml,0.0781,0.4255,other
+practice_0_75,20 Film Coated Tablets,0.0695,0.5384,other
+practice_0_75,30 Tablets,0.0738,0.589,other
+practice_0_75,MRP: Rs. 69148,0.0767,0.6831,other
+practice_0_75,Biocore Pharmaceuticals,0.1056,0.7583,company
+practice_0_75,500mg,0.0953,0.2157,ingredient
+practice_0_75,Keep,0.0386,0.3939,other
+practice_0_76,QUITORIA 40 MG/240 MG TABLET DT,0.1424,0.0687,name
+practice_0_76,Artemether 40mg,0.0603,0.1993,ingredient
+practice_0_76,Lumefantrine 240mg,0.1039,0.2915,ingredient
+practice_0_76,No.,0.067,0.4405,other
+practice_0_76,038776,0.1022,0.4171,other
+practice_0_76,MRP. Rs. 74859,0.0536,0.5159,other
+practice_0_76,30 Tablets,0.0603,0.6248,other
+practice_0_76,Date 06/2028,0.0469,0.7035,other
+practice_0_76,Merck Ltd,0.0737,0.7705,company
+practice_0_76,Reg:,0.0968,0.4357,other
+practice_0_76,Exp:,0.0447,0.7138,other
+practice_0_77,To be sold on prescription only,0.0848,0.0983,other
+practice_0_77,Dosage: as directed by the physician,0.1387,0.185,other
+practice_0_77,RATAN,0.1291,0.3391,name
+practice_0_77,No. 01206,0.0462,0.4971,other
+practice_0_77,Roxithromycin ]SOmg,0.0867,0.5703,ingredient
+practice_0_77,M.R.P_,0.0385,0.7013,other
+practice_0_77,Rs. 75397,0.0462,0.6898,other
+practice_0_77,Shilar Pharmaceuticals,0.0771,0.7534,company
+practice_0_77,Reg:,0.0514,0.5013,other
+practice_0_78,FAYOZITH,0.1759,0.1138,name
+practice_0_78,Azithromycin 5OOmg,0.1603,0.2448,ingredient
+practice_0_78,30 Tablets,0.0448,0.431,other
+practice_0_78,Protect from light and moisture,0.0741,0.4793,other
+practice_0_78,No. 017429,0.0862,0.5724,other
+practice_0_78,MRP. Rs. 87748,0.0776,0.6655,other
+practice_0_78,Indo-Asia Pharma Care,0.1293,0.7328,company
+practice_0_78,Reg:,0.0945,0.5622,other
+practice_0_79,MOREASE- SR CAPSULE,0.1415,0.0806,name
+practice_0_79,Mebeverine 2OOmg,0.1002,0.2515,ingredient
+practice_0_79,Exp. Date 05/2028,0.0629,0.3615,other
+practice_0_79,10 x 10 Capsules,0.0707,0.4538,other
+practice_0_79,Shake well before use,0.0511,0.558,other
+practice_0_79,20 Film Coated Tablets,0.0629,0.6444,other
+practice_0_79,Dr Reddy's Laboratories Ltd,0.1218,0.7328,company
+practice_0_80,Bitor 90 Tablet,0.2299,0.1207,name
+practice_0_80,Etoricoxib 90mg,0.0977,0.3525,ingredient
+practice_0_80,Batch No: B43304,0.1073,0.4464,other
+practice_0_80,Store below 25 €,0.0575,0.5402,other
+practice_0_80,Net content 60 ml,0.0728,0.6609,other
+practice_0_80,Ravic Healthcare,0.0958,0.7107,company
+practice_0_81,Reg: No. 043968,0.0452,0.0624,other
+practice_0_81,10 x 10 Capsules,0.0562,0.1388,other
+practice_0_81,Nimesulide 10Omg,0.1076,0.2231,ingredient
+practice_0_81,30 Tablets,0.0499,0.337,other
+practice_0_81,Batch No. B82463,0.0452,0.4243,other
+practice_0_81,M.R.P.,0.0593,0.4977,other
+practice_0_81,Rs. 32527,0.0702,0.4945,other
+practice_0_81,Nimuvoiz 100mg/32Smg Tablet,0.1373,0.5757,name
+practice_0_81,Paracetamol,0.0437,0.7207,ingredient
+practice_0_81,325mg,0.0686,0.7145,ingredient
+practice_0_81,Voizmed Pharma Pvt Ltd,0.0608,0.7832,company
+practice_0_82,Cefixime,0.1157,0.1138,ingredient
+practice_0_82,No. 044465,0.0746,0.2332,other
+practice_0_82,Clavulanic Acid,0.069,0.3582,ingredient
+practice_0_82,Rx only,0.0672,0.416,other
+practice_0_82,Cefcan-CV Tablet,0.1157,0.5131,name
+practice_0_82,Protect from light and moisture,0.0951,0.6735,other
+practice_0_82,Resolute Healthcare,0.0672,0.7537,company
+practice_0_82,200mg,0.134,0.1233,ingredient
+practice_0_82,Reg:,0.1004,0.2185,other
+practice_0_82,125mg,0.0742,0.3696,ingredient
+practice_0_83,Vasu,0.0361,0.0944,company
+practice_0_83,Organics Pvt Ltd,0.0611,0.0736,company
+practice_0_83,Fexovor,0.075,0.1569,name
+practice_0_83,Montelukast 10mg,0.0931,0.2792,ingredient
+practice_0_83,Shake,0.0583,0.3903,other
+practice_0_83,before use,0.0667,0.3722,other
+practice_0_83,For,0.0333,0.4806,name
+practice_0_83,use,0.0333,0.475,other
+practice_0_83,Mfg: Date 05/2026,0.0722,0.4972,other
+practice_0_83,MRP. Rs. 9409,0.0667,0.5903,other
+practice_0_83,Fexofenadine 120mg,0.0583,0.6931,ingredient
+practice_0_83,Rx only,0.0389,0.7278,other
+practice_0_83,20 Film Coated Tablets,0.0736,0.8292,other
+practice_0_83,well,0.0569,0.3834,other
+practice_0_83,oral,0.0419,0.4728,other
+practice_0_84,Batch No. B5o940,0.0795,0.0688,other
+practice_0_84,Protect from light and moisture,0.0398,0.159,other
+practice_0_84,Cefpodoxime Proxetil,0.0657,0.2202,ingredient
+practice_0_84,Rx only,0.0398,0.3119,other
+practice_0_84,Dosage: as directed by the physician,0.0826,0.3884,other
+practice_0_84,ROSPOD SOMG DRY SYRUP,0.1024,0.4801,name
+practice_0_84,MRP,0.0398,0.6269,other
+practice_0_84,Rs. 4635,0.0398,0.63,other
+practice_0_84,Mfg: Date 02/2026,0.0474,0.6957,other
+practice_0_84,Crossford Healthcare,0.0673,0.7783,company
+practice_0_84,s5omg,0.0715,0.2204,name
+practice_0_85,Man Serve Pharma,0.0583,0.1031,company
+practice_0_85,Fexofenadine 120mg,0.0919,0.2063,ingredient
+practice_0_85,30 Tablets,0.0897,0.3475,other
+practice_0_85,10 X10 Capsules,0.0673,0.4529,other
+practice_0_85,Fox 120mg Tablet,0.1704,0.5695,name
+practice_0_85,Protect from light and moisture,0.083,0.7444,other
+practice_0_86,Conimox,0.092,0.1041,name
+practice_0_86,Amoxycillin 250mg,0.1011,0.2021,ingredient
+practice_0_86,Cloxacillin 250mg,0.086,0.3198,ingredient
+practice_0_86,Rx only,0.0543,0.4359,other
+practice_0_86,Mfg: Date 04/2026,0.098,0.4495,other
+practice_0_86,10 x 10,0.0452,0.5611,other
+practice_0_86,Capsules,0.0588,0.543,other
+practice_0_86,To be sold on,0.0573,0.6229,other
+practice_0_86,prescription only,0.0724,0.6003,other
+practice_0_86,Net content 60 ml,0.0799,0.736,other
+practice_0_86,Medconic Healthcare,0.0603,0.7964,company
+practice_0_87,20,0.0447,0.1443,other
+practice_0_87,Film Coated Tablets,0.0979,0.0962,other
+practice_0_87,Reg: No. 083594,0.0636,0.232,other
+practice_0_87,reach of children,0.0687,0.2491,other
+practice_0_87,Keep out of the,0.0619,0.2732,other
+practice_0_87,Vitamin D3 6O0001U,0.1443,0.3608,ingredient
+practice_0_87,Dfly 60K Softgel Capsule,0.2474,0.4536,name
+practice_0_87,25 €,0.0515,0.6289,other
+practice_0_87,Store below,0.0515,0.6426,other
+practice_0_87,New India Company,0.0979,0.744,company
+practice_0_88,MRP Rs: 33849,0.052,0.0708,other
+practice_0_88,Cefixime SOmg/Sml,0.0809,0.1517,ingredient
+practice_0_88,20 Film Coated Tablets,0.0607,0.25,other
+practice_0_88,Rxonly,0.0405,0.3353,other
+practice_0_88,Ofloxacin 5omg/5ml,0.0968,0.4003,ingredient
+practice_0_88,Date 08/2028,0.0549,0.513,other
+practice_0_88,OFLOMAC CX DRY SYRUP,0.1084,0.5867,name
+practice_0_88,Dosage: as directed by the physician,0.0867,0.7298,other
+practice_0_88,Macleods Pharmaceuticals Pvt Ltd,0.0621,0.8295,company
+practice_0_88,Exp:,0.0734,0.5074,other
+practice_0_89,ZIL,0.1816,0.1138,name
+practice_0_89,Tinidazole 1000mg,0.0878,0.3812,ingredient
+practice_0_89,Keep out of the reach of children,0.0858,0.4232,other
+practice_0_89,30 Tablets,0.0519,0.5629,other
+practice_0_89,20 Film Coated Tablets,0.0798,0.6168,other
+practice_0_89,Abbott,0.0719,0.6886,company
+practice_0_90,Aishwarya Healthcare,0.0952,0.1052,company
+practice_0_90,Unopen 100Omg Injection,0.1886,0.1686,name
+practice_0_90,Meropenem 1OOOmg,0.1085,0.3122,ingredient
+practice_0_90,Net content 60 ml,0.0735,0.4424,other
+practice_0_90,Protect from light and moisture,0.1152,0.5125,other
+practice_0_90,20 Film Coated Tablets,0.0651,0.591,other
+practice_0_90,Dosage: as directed by the,0.0735,0.7162,other
+practice_0_90,Exp. Date 03/2028,0.0518,0.7863,other
+practice_0_90,physician,0.0766,0.6937,other
+practice_0_91,BACTOSAR,0.1492,0.0738,name
+practice_0_91,Ceftriaxone,0.0738,0.2377,ingredient
+practice_0_91,Sulbactam,0.0475,0.3557,ingredient
+practice_0_91,Shake well before use,0.0656,0.4148,other
+practice_0_91,To be sold on prescription only,0.0721,0.4902,other
+practice_0_91,Batch No. B24065,0.0836,0.5885,other
+practice_0_91,Dosage: as directed by the physician,0.1443,0.6574,other
+practice_0_91,Sarvear Pharmaceuticals,0.0885,0.782,company
+practice_0_91,soomg,0.0849,0.2444,ingredient
+practice_0_91,2S0mg,0.0618,0.3543,ingredient
+practice_0_92,MRP. Rs. 55427,0.0586,0.0733,other
+practice_0_92,Batch No. B22514,0.0586,0.1515,other
+practice_0_92,of the reach of children,0.0619,0.2427,other
+practice_0_92,Vortioxetine 2Omg,0.0782,0.3371,ingredient
+practice_0_92,No. 089816,0.0684,0.4316,other
+practice_0_92,BRINTELLIX 20MG TABLET,0.0863,0.5326,name
+practice_0_92,20 Film Coated Tablets,0.0391,0.6515,other
+practice_0_92,Rx only,0.0521,0.7264,other
+practice_0_92,Lundbeck India Pvt Ltd,0.0651,0.8127,company
+practice_0_92,Keep,0.0745,0.2445,other
+practice_0_92,out,0.0519,0.2517,other
+practice_0_92,Reg:,0.0844,0.4318,other
+practice_0_93,For oral use,0.0757,0.0978,other
+practice_0_93,30 Tablets,0.0505,0.2066,other
+practice_0_93,10 x 10,0.0599,0.2823,other
+practice_0_93,Capsules,0.0773,0.2855,other
+practice_0_93,Ofloxacin zoomg,0.1183,0.3328,ingredient
+practice_0_93,Ofmitsu,0.1546,0.429,name
+practice_0_93,Net content 60 ml,0.0442,0.6435,other
+practice_0_93,Protect from light and moisture,0.0899,0.6861,other
+practice_0_93,Tri Mitsu Pharmaceuticals,0.0789,0.7965,company
+practice_0_94,ISR 40MG TABLET SR,0.1767,0.0698,name
+practice_0_94,Isoxsuprine,0.107,0.245,ingredient
+practice_0_94,Store below 25 C,0.0682,0.3643,other
+practice_0_94,Mfg. Date 02/2026,0.0884,0.4372,other
+practice_0_94,MRP. Rs. 34588,0.045,0.5643,other
+practice_0_94,Shake well before use,0.0698,0.6248,other
+practice_0_94,out of the reach of children,0.0775,0.7163,other
+practice_0_94,Treatwell Pharma,0.0682,0.7845,company
+practice_0_94,40mg,0.1176,0.2513,ingredient
+practice_0_94,Keep,0.0772,0.7025,other
+practice_0_95,MOXIGAP 2S0MG CAPSULE,0.2124,0.0725,name
+practice_0_95,Amoxycillin,0.0898,0.2798,ingredient
+practice_0_95,Protect,0.0898,0.3523,other
+practice_0_95,light and moisture,0.1123,0.3782,other
+practice_0_95,Shake well before use,0.0553,0.4732,other
+practice_0_95,30 Tablets,0.1036,0.5613,other
+practice_0_95,MRP. Rs 36085,0.0881,0.6701,other
+practice_0_95,Everwell Pharma Pvt Ltd,0.1088,0.7651,company
+practice_0_95,250mg,0.0929,0.292,ingredient
+practice_0_95,from,0.0877,0.3663,other
+practice_0_96,TNT Lifesciences,0.0697,0.0803,company
+practice_0_96,Tamson,0.0987,0.1592,name
+practice_0_96,Tamsulosin 0.4mg,0.0645,0.3066,ingredient
+practice_0_96,Finasteride Smg,0.0566,0.3684,ingredient
+practice_0_96,Batch No. B72617,0.0539,0.4368,other
+practice_0_96,For,0.0474,0.5461,other
+practice_0_96,use,0.0487,0.5382,other
+practice_0_96,To be sold on,0.0658,0.6237,other
+practice_0_96,prescription only,0.0842,0.6013,other
+practice_0_96,Protect from light and moisture,0.0697,0.6829,other
+practice_0_96,Dosage: #s directed by the,0.0553,0.7592,other
+practice_0_96,Store below 25 C,0.05,0.8408,other
+practice_0_96,oral,0.0589,0.5343,other
+practice_0_96,physician,0.0525,0.7461,other
+practice_0_97,Reticure Pharmaceuticals,0.0503,0.0716,company
+practice_0_97,Rezix-0 Tablet,0.096,0.1341,name
+practice_0_97,Cefixime 200mg,0.1159,0.2652,ingredient
+practice_0_97,Ofloxacin goomg,0.1159,0.3674,ingredient
+practice_0_97,below 25 €,0.061,0.4726,other
+practice_0_97,30 Tablets,0.0427,0.5823,other
+practice_0_97,Shake well before use,0.064,0.6296,other
+practice_0_97,Date 02/2028,0.064,0.7241,other
+practice_0_97,T0 X 10,0.0396,0.8354,other
+practice_0_97,Capsules,0.0564,0.8323,other
+practice_0_97,Store,0.0575,0.4682,other
+practice_0_97,Exp:,0.0759,0.7166,other
+practice_0_98,Protect from light and moisture,0.129,0.0707,other
+practice_0_98,Exp Date 01/2028,0.0768,0.1644,other
+practice_0_98,FEXOPEP,0.1244,0.2488,name
+practice_0_98,Net content 60 ml,0.0492,0.3871,other
+practice_0_98,Fexofenadine 180mg,0.0937,0.4531,ingredient
+practice_0_98,Dosage: &s directed by the physician,0.0768,0.5653,other
+practice_0_98,Kccp,0.0307,0.6651,other
+practice_0_98,of the reach of children,0.0461,0.6452,other
+practice_0_98,Rx ouly,0.0369,0.7035,other
+practice_0_98,World Healthcare Pharma,0.1045,0.7527,company
+practice_0_98,out,0.0296,0.6634,other
+practice_0_99,Allergan India Pvt Ltd,0.0875,0.0875,company
+practice_0_99,ALBALON,0.1375,0.1641,name
+practice_0_99,Ketotifen 0.,0.0578,0.3188,ingredient
+practice_0_99,Reg No. 021927,0.0375,0.3969,other
+practice_0_99,To be sold on prescription only,0.0938,0.4797,other
+practice_0_99,Store below 25 €,0.0422,0.5641,other
+practice_0_99,Dosage: as directed by the physician,0.0656,0.6234,other
+practice_0_99,Protect from light and moisture,0.0891,0.7188,other
+practice_0_99,Batch No. B16913,0.05,0.8094,other
+practice_0_99,Smg,0.073,0.3205,ingredient
+practice_0_100,RIVAPLAST,0.1578,0.1107,name
+practice_0_100,Rivastigmine 9mg,0.1557,0.2643,ingredient
+practice_0_100,Rx only,0.041,0.4734,other
+practice_0_100,Batch No: 820617,0.084,0.5225,other
+practice_0_100,Fo 01038,0.0492,0.6352,other
+practice_0_100,Zuventus Healthcare Ltd,0.1393,0.6701,company
+practice_0_100,Re,0.0504,0.6438,other
+practice_0_101,OVIPREG,0.1434,0.067,name
+practice_0_101,Clomiphene 25mg,0.1024,0.2551,ingredient
+practice_0_101,Protect from light,0.0447,0.3799,other
+practice_0_101,moisture,0.0298,0.3855,other
+practice_0_101,Store below 25 C,0.067,0.4674,other
+practice_0_101,Date 02/2028,0.0894,0.5512,other
+practice_0_101,30 Tablets,0.0782,0.6872,other
+practice_0_101,Win-Medicare Pvt Ltd,0.0596,0.7858,company
+practice_0_101,and,0.0377,0.3815,other
+practice_0_101,Exp:,0.0927,0.5682,other
+practice_0_102,Moxsi KT Eye Drop,0.1442,0.0846,name
+practice_0_102,Ketorolac 0.5% wlv,0.0768,0.21,ingredient
+practice_0_102,Moxifloxacin 0.5% wlv,0.0956,0.315,ingredient
+practice_0_102,Shake well before use,0.0893,0.3856,other
+practice_0_102,Net content 60 ml,0.0784,0.489,other
+practice_0_102,10 x 10,0.0627,0.6097,other
+practice_0_102,Capsules,0.0846,0.5893,other
+practice_0_102,Reg: No. 093965,0.1066,0.6646,other
+practice_0_102,Amsure Healthcare,0.0862,0.7696,company
+practice_0_103,Hetero Drugs Ltd,0.0983,0.1004,company
+practice_0_103,Bortero,0.1092,0.2445,name
+practice_0_103,Bortezomib,0.0873,0.3996,ingredient
+practice_0_103,10 * 10 Capsules,0.0568,0.5284,other
+practice_0_103,20 Film Coated Tablets,0.0939,0.6354,other
+practice_0_103,Dosage: as directed by the physician,0.083,0.762,other
+practice_0_103,3.Smg,0.1284,0.3867,ingredient
+practice_0_104,Ictasure,0.116,0.1178,name
+practice_0_104,Lamotrigine SOmg,0.1142,0.2689,ingredient
+practice_0_104,Protect from light and moisture,0.109,0.3761,other
+practice_0_104,To be sold on,0.0721,0.5026,other
+practice_0_104,prescription only,0.0914,0.4851,other
+practice_0_104,Mfg. Date,0.0527,0.5975,other
+practice_0_104,05/2026,0.0721,0.5764,other
+practice_0_104,Shake well before use,0.0861,0.6872,other
+practice_0_104,Abbott,0.0457,0.8084,company
+practice_0_105,Ololize 0.1%,0.127,0.127,name
+practice_0_105,Olopatadine 0.1% wlv,0.0748,0.288,ingredient
+practice_0_105,Protect from light and moisture,0.0703,0.3787,other
+practice_0_105,012935,0.0839,0.5147,other
+practice_0_105,To be sold on prescription only,0.1134,0.6122,other
+practice_0_105,Rexit Pharmaceutical,0.0726,0.7256,company
+practice_0_105,Eye,0.1606,0.1362,name
+practice_0_105,Drop,0.147,0.1476,name
+practice_0_105,Reg:,0.0924,0.4923,other
+practice_0_105,No.,0.074,0.5016,other
+practice_0_106,Batch No. B70682,0.0829,0.0809,other
+practice_0_106,Ambicort,0.1272,0.2216,name
+practice_0_106,10 X 10 Capsules,0.0501,0.3969,other
+practice_0_106,Rx only,0.0539,0.4817,other
+practice_0_106,Keep out of the reach of children,0.0636,0.5645,other
+practice_0_106,Deflazacort,0.0539,0.6705,ingredient
+practice_0_106,Ambience Pharma,0.0732,0.7726,company
+practice_0_106,6mg,0.0746,0.665,ingredient
+practice_0_107,Triczon $ 250mg/125mg Injection,0.162,0.0562,name
+practice_0_107,Mfg: Date 05/2026,0.0645,0.2281,other
+practice_0_107,20 Film Coated Tablets,0.0529,0.3107,other
+practice_0_107,Ceftriaxone 250mg,0.0694,0.3818,ingredient
+practice_0_107,Sulbactam 125mg,0.0645,0.4777,ingredient
+practice_0_107,Shake well before use,0.0496,0.5752,other
+practice_0_107,Protect from light and moisture,0.0744,0.6198,other
+practice_0_107,Wellmed Pharma,0.0843,0.7421,company
+practice_0_108,Rabikon,0.113,0.108,name
+practice_0_108,Rabeprazole,0.1296,0.211,ingredient
+practice_0_108,Protect from light and moisture,0.1279,0.3189,other
+practice_0_108,To be sold on prescription,0.093,0.4452,other
+practice_0_108,only,0.0664,0.4834,other
+practice_0_108,MRP. Rs. 2905,0.0532,0.5548,other
+practice_0_108,Shake well before use,0.0698,0.6196,other
+practice_0_108,Store below 25 €,0.0498,0.6944,other
+practice_0_108,Kontest Chemicals Ltd,0.0847,0.7791,company
+practice_0_108,2omg,0.1143,0.2377,ingredient
+practice_0_109,LEVOFLOX 500 INFUSION,0.1608,0.085,name
+practice_0_109,Levofloxacin S00mg,0.0887,0.2384,ingredient
+practice_0_109,10 x 10 Capsules,0.0739,0.3457,other
+practice_0_109,To be sold on prescription only,0.0887,0.4362,other
+practice_0_109,Date 05/2028,0.0813,0.5434,other
+practice_0_109,MRP: Rs. 54081,0.0998,0.6636,other
+practice_0_109,Cipla Ltd,0.0739,0.7634,company
+practice_0_109,Exp.,0.0976,0.5344,other
+practice_0_110,Merotuit 1OOOmg Injection,0.1653,0.0652,name
+practice_0_110,Meropenem 100Omg,0.1081,0.2401,ingredient
+practice_0_110,Protect from light and moisture,0.1017,0.3227,other
+practice_0_110,To be sold on prescription only,0.097,0.4134,other
+practice_0_110,Dosage: as directed by the,0.0636,0.5135,other
+practice_0_110,'physician,0.0636,0.4992,other
+practice_0_110,Keep out of the reach of children,0.0827,0.601,other
+practice_0_110,Batch No. B90004,0.062,0.6804,other
+practice_0_110,Skiptuit Healthcare,0.097,0.7806,company
+practice_0_111,Albia Biocare,0.0341,0.0626,company
+practice_0_111,TABOCEF,0.0853,0.128,name
+practice_0_111,Cefixime 200mg,0.0782,0.2418,ingredient
+practice_0_111,Azithromycin 250mg,0.091,0.3357,ingredient
+practice_0_111,Net content 60 ml,0.0555,0.4481,other
+practice_0_111,Date 04/2028,0.0711,0.5249,other
+practice_0_111,20 Film Coated Tablets,0.0512,0.6131,other
+practice_0_111,To be sold on,0.037,0.7027,other
+practice_0_111,prescription only,0.0541,0.6956,other
+practice_0_111,30 Tablets,0.0427,0.7738,other
+practice_0_111,For oral use,0.0398,0.8506,other
+practice_0_111,Exp.,0.0708,0.5336,other
+practice_0_112,Novartis India Ltd,0.0571,0.1061,company
+practice_0_112,Rx only,0.0816,0.2102,other
+practice_0_112,Store below 25 €,0.0878,0.3061,other
+practice_0_112,Net content 60 ml,0.049,0.4408,other
+practice_0_112,Metoprolol Tartrate,0.1143,0.5286,ingredient
+practice_0_112,LOPRESOR,0.1735,0.6714,name
+practice_0_112,50mg,0.1282,0.5349,ingredient
+practice_0_113,Swastik Pharmaceuticals,0.0476,0.0873,company
+practice_0_113,Loperamide,0.0556,0.1786,ingredient
+practice_0_113,Furazolidone 100mg,0.119,0.2817,ingredient
+practice_0_113,Net content 60 ml,0.0476,0.4206,other
+practice_0_113,NEOSTEP,0.1071,0.5119,name
+practice_0_113,Batch No_,0.0754,0.6687,other
+practice_0_113,B20249,0.0794,0.6687,other
+practice_0_113,10 X 10 Capsules,0.0754,0.7917,other
+practice_0_113,1mg,0.0688,0.1729,ingredient
+practice_0_114,Sultamicillin tosilate,0.1107,0.0871,ingredient
+practice_0_114,MYCLIN,0.1543,0.2087,name
+practice_0_114,For oral use,0.069,0.4338,other
+practice_0_114,20 Film Coated Tablets,0.0762,0.5281,other
+practice_0_114,30 Tablets,0.0508,0.6243,other
+practice_0_114,Nel content 60 ml,0.0472,0.6897,other
+practice_0_114,Jabs Biotech Pvt Ltd,0.0726,0.7858,company
+practice_0_114,375mg,0.1177,0.1054,ingredient
+practice_0_115,0 CEF SOOMG INJECTION,0.1732,0.0907,name
+practice_0_115,Cefuroxime S0Omg,0.0928,0.2845,ingredient
+practice_0_115,shake well belole ust,0.0412,0.4351,other
+practice_0_115,Store below 25 €,0.0619,0.5155,other
+practice_0_115,Keep out of the reach of children,0.134,0.6082,other
+practice_0_115,Oscar Remedies Pvt Ltd,0.0763,0.7526,company
+practice_0_116,Unimarck Phana India Ltd,0.0582,0.0873,company
+practice_0_116,MELANORM CREAM,0.1145,0.1564,name
+practice_0_116,Hydroquinone 4% wlw,0.0764,0.3291,ingredient
+practice_0_116,Doiage: 08 directed bythe phyteian,0.0473,0.4145,other
+practice_0_116,Mfg: Date 06/2026,0.0582,0.4909,other
+practice_0_116,MRP,0.0691,0.6018,other
+practice_0_116,Rs. 87351,0.0873,0.5818,other
+practice_0_116,Shake well before use,0.0582,0.7055,other
+practice_0_116,20 Film Coated Tablets,0.0545,0.8109,other
+practice_0_117,Jarson Pharmaceuticals,0.0589,0.0665,company
+practice_0_117,BUPAIN,0.1314,0.1692,name
+practice_0_117,Ibuprofen,0.0604,0.3248,ingredient
+practice_0_117,Paracetamol 125mg,0.0997,0.4018,ingredient
+practice_0_117,10 x 10 Capsules,0.0423,0.5166,other
+practice_0_117,Mfg: Date 05/2026,0.0665,0.5937,other
+practice_0_117,MRP. Rs. 83288,0.0423,0.6888,other
+practice_0_117,30 Tablets,0.0634,0.7568,other
+practice_0_117,For oral use,0.0242,0.8565,other
+practice_0_117,100mg,0.0737,0.3174,ingredient
+practice_0_118,Sodium Picosulfate Smg/sml,0.0987,0.0812,ingredient
+practice_0_118,10 x 10,0.0414,0.1656,other
+practice_0_118,Capsules,0.0573,0.1672,other
+practice_0_118,Shake well before use,0.0717,0.2389,other
+practice_0_118,Date 02/2028,0.0653,0.3487,other
+practice_0_118,Alpicno,0.1274,0.4522,name
+practice_0_118,Protect from light and moisture,0.1003,0.543,other
+practice_0_118,MRP: Rs. 13699,0.0685,0.6561,other
+practice_0_118,20 Film Coated Tabiets,0.0462,0.7166,other
+practice_0_118,Alkem,0.0382,0.7962,company
+practice_0_118,Laboratories Ltd,0.0589,0.7946,company
+practice_0_118,Exp.,0.068,0.3362,other
+practice_0_119,Czo Chrono 250,0.0899,0.0632,name
+practice_0_119,mg/25o mg Tablet,0.1314,0.0466,name
+practice_0_119,Sodium Valproate 250mg,0.0932,0.2013,ingredient
+practice_0_119,Valproic Acid 250mg,0.0549,0.3012,ingredient
+practice_0_119,Shake well before use,0.0399,0.3894,other
+practice_0_119,Reg: No. 079381,0.0449,0.4692,other
+practice_0_119,Dosage 49 directed by the phyaician,0.0416,0.5474,other
+practice_0_119,10 x 10 Capsules,0.0865,0.6223,other
+practice_0_119,20 Film Coated Tablets,0.0532,0.7354,other
+practice_0_119,Tonrent Pharmaceutical Lid,0.0333,0.827,company
