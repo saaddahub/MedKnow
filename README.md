@@ -29,7 +29,7 @@ EasyOCR (photo to text) and Google's speech service (voice to text) are ready-ma
 
 ## Set it up
 
-You need Python 3.11 or newer.
+You need Python 3.12 or newer. We tested it on 3.14.
 
 1. Install the packages. This is a big download, because EasyOCR needs PyTorch:
 
@@ -108,7 +108,7 @@ You need a free [Twilio](https://www.twilio.com) account and [ngrok](https://ngr
 
 ## Still to do
 
-- **Check the facts.** No one has checked `lists/ingredients.csv` yet. Compare each row with its source, then write your name in `checked_by`. Until then, the app shows "Not checked by our team yet".
+- **Check the facts.** No one has checked `lists/ingredients.csv` yet. Compare each row with its source, then write your name in `checked_by`. The vitamin B1 + B6 + B12 row (Neurobion) has no source yet, so find one first. Until then, the app shows "Not checked by our team yet".
 - **Read the Urdu** in `lists/phrases.csv` and `lists/brands.csv`, and fix mistakes.
 - **Confirm the brands.** 28 brands in `lists/brands.csv` have no DRAP registration number.
 - **Take about 100 real box photos** and train Model 3 again. Notebook 3 says how.
